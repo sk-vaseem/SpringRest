@@ -1,0 +1,14 @@
+spring:
+application:
+  name: springrest
+datasource:
+  url: jdbc:mysql://localhost:3306/company
+  username: root
+  password: root@39  
+  driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+    ddl-auto: update
+    show-sql: true
+app:
+  key: sql
